@@ -1,0 +1,5 @@
+{
+  "client_id": "ASPIRE_CLIENT_ID",
+  "client_secret": "ASPIRE_CLIENT_SECRET",
+  "base_url": "https://cloud-api.youraspire.com"
+}
